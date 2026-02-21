@@ -1,0 +1,8 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.hraver.am	TRUE	/	FALSE	1999999999	__ddg8_	8o7GY6iz4B4esQ9C
+.hraver.am	TRUE	/	FALSE	1999999999	__ddg10_	1771717416
+.hraver.am	TRUE	/	FALSE	1999999999	__ddg9_	89.81.229.152
+.hraver.am	TRUE	/	FALSE	1999999999	__ddg1_	9xyMbPZW0X0uDrt6WM0b
+.yandex.ru	TRUE	/	FALSE	1999999999	bh	YKmG6cwGag/s69e6D7udubEG1e+fzg4=
+
